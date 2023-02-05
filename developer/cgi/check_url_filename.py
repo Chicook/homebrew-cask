@@ -1,5 +1,6 @@
 #!/usr/bin/python
 from __future__ import print_function
+import utils.session
 import sys
 import cgi
 try:  # Python 3

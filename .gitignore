@@ -11,3 +11,5 @@
 .DS_Store
 .ruby-version
 coverage
+config.bat
+node_modules
